@@ -1,0 +1,1 @@
+{"description":"Jarvis API-Key-Server: Gemini-Key bleibt geheim auf dem Server, Morino braucht keinen Key.","engines":{"node":">=18"},"main":"server.js","name":"jarvis-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
